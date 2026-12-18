@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soumya Chouhan portfolio</title>
+<meta name="description" content="Soumya Chouhan, creative strategist: content strategy, social media, YouTube growth and AI-integrated workflows. After reading the About section, visitors pick an ice cream flavour to see each part of marketing, play a six-stage creative process from goals to iteration, see results across three roles, run AI-automated content workflows for clipping, posting and metrics, click planets in an orbiting social media ecosystem, scrub an interactive YouTube analytics chart, and build founder personal-brand post ideas. Dark editorial design, with a light mode, using stacked serif capitals, swash script initials, pixel type and red accents, like an award-winning designer folio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Pinyon+Script&family=Silkscreen&family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;
+--bg:#111111;--ink:#e9e6df;--ink2:#cfccc5;--soft:#8f8c86;--line:#2b2b2b;--card:#191919;--red:#ff3b2f;
+--serif:'Libre Caslon Display','Times New Roman',serif;
+--script:'Pinyon Script','Snell Roundhand',cursive;
+--pixel:'Silkscreen','Courier New',monospace;
+--sans:'Inter Tight',Inter,system-ui,sans-serif}
+:root[data-mode=light]{color-scheme:light;--bg:#f5f4f1;--ink:#151515;--ink2:#3b3a37;--soft:#6c6a65;--line:#d9d7d1;--card:#ebeae6;--red:#e8261b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip;transition:background .45s,color .45s}
+a{color:inherit}
+p{margin:0}
+h1,h2,h3{margin:0;font-weight:400}
+::selection{background:var(--red);color:#fff}
+.band{padding-block:clamp(48px,7vw,110px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.rule{border-top:1px solid var(--line)}
+.sc{font-family:var(--script);text-transform:none;font-size:1.32em;line-height:0;letter-spacing:0;margin-right:-.04em;vertical-align:-.04em}
+.sun{background:none;border:0;padding:0;margin:0;color:inherit;font:inherit;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;vertical-align:middle;border-radius:50%;transition:color .2s,transform .4s}
+.sun:hover{color:var(--red);transform:scale(1.2)}
+.sun .pxi{animation:sunspin 6s linear infinite}
+.sun:nth-of-type(2) .pxi{animation-direction:reverse}
+.sun:hover .pxi{animation-duration:1.5s}
+@keyframes sunspin{to{transform:rotate(360deg)}}
+.sun .pxi{height:.9em}
+#hero .ln.pxl.ai{font-size:.44em;line-height:1.5}
+.pxi{display:inline-block;height:.78em;width:auto;vertical-align:-.04em;shape-rendering:crispEdges}
+.lbl{font-size:13px;color:var(--soft);line-height:1.4}
+
+.sh{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:24px;align-items:end;border-top:1px solid var(--line);padding-top:18px}
+.sh h2{font-family:var(--serif);text-transform:uppercase;font-size:clamp(34px,5.6vw,80px);line-height:.95;letter-spacing:-.01em}
+.sh .lbl b{display:block;color:var(--ink);font-weight:500}
+.intro{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:24px;margin-top:24px}
+.intro p{font:500 clamp(19px,2vw,26px)/1.25 var(--sans);letter-spacing:-.02em;max-width:36ch}
+
+#prog{position:fixed;top:0;left:0;height:2px;width:0;background:var(--red);z-index:60}
+nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;padding:12px max(4vw,16px);font-size:13px;align-items:center}
+nav a{text-decoration:none;min-height:24px;display:inline-flex;align-items:center}
+nav a:hover{color:var(--red)}
+nav .me{font-weight:600}
+nav .end{justify-content:flex-end}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;font:600 15px var(--sans);text-decoration:none;border:0;cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.btn svg{width:16px;height:16px}
+.b-red{background:var(--red);color:#fff}
+.b-line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.b-line:hover{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+
+#hero{position:relative;overflow:hidden;padding-top:clamp(40px,7vw,96px)}
+.stack{text-align:center;font-family:var(--serif);text-transform:uppercase;font-size:clamp(28px,7.4vw,112px);line-height:.98;letter-spacing:-.01em}
+.stack .ln{display:block;white-space:nowrap}
+.stack .ln.pxl{font-family:var(--pixel);font-size:.66em;line-height:1.35;letter-spacing:-.02em}
+.stack .w span{display:inline-block}
+#hero .ln.nm{font:400 1.5em/1.12 var(--script);text-transform:none;letter-spacing:0;color:var(--ink);padding:0 .15em}
+#hero .ln.role{font-size:.72em;margin-top:.06em;line-height:1.05}
+#hero .ul{display:inline-block;padding-bottom:.08em;background:linear-gradient(var(--red),var(--red)) no-repeat left bottom/100% 3px;animation:ulIn 1s .3s cubic-bezier(.6,.1,.2,1) both}
+@keyframes ulIn{from{background-size:0% 3px}to{background-size:100% 3px}}
+.stack .w.go span{animation:hop .5s ease both;animation-delay:calc(var(--i)*28ms)}
+@keyframes hop{40%{transform:translateY(-.12em)}}
+.hcta{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:clamp(20px,3vw,34px)}
+.trail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,64px);margin-top:clamp(36px,5vw,64px);border-top:1px solid var(--line);padding:22px 0 clamp(70px,8vw,110px)}
+.ms b{display:block;font:400 clamp(32px,3.8vw,52px)/1 var(--serif);color:var(--ink);margin-bottom:6px}
+.ms{transition:opacity .7s,transform .7s cubic-bezier(.3,1.5,.5,1)}
+.trail.wait .ms{opacity:.12;transform:translateY(10px)}
+.trail.wait .ms.on{opacity:1;transform:none}
+#paths{position:absolute;left:0;top:0;z-index:1;pointer-events:none;overflow:visible;opacity:0;transition:opacity 1s}
+#paths.show{opacity:1}
+#paths .pe{fill:none;stroke:color-mix(in srgb,var(--ink) 7%,transparent);stroke-width:24;stroke-linecap:round;stroke-linejoin:round}
+#paths .ps{fill:none;stroke:color-mix(in srgb,var(--ink) 17%,var(--bg));stroke-width:14;stroke-linecap:round;stroke-dasharray:8 9}
+#paths .md{fill:var(--bg);stroke:color-mix(in srgb,var(--ink) 30%,var(--bg));stroke-width:2;transition:fill .4s,stroke .4s}
+#paths .md.on{fill:var(--red);stroke:var(--red)}
+#mini{position:absolute;left:0;top:0;width:40px;height:52px;z-index:4;pointer-events:none;will-change:transform}
+#mini svg{width:100%;height:100%;display:block;overflow:visible;transition:transform .2s}
+#mini.left svg{transform:scaleX(-1)}
+#mini .l1,#mini .l2{transform-box:fill-box;transform-origin:50% 0}
+#mini.walk .l1{animation:leg .34s ease-in-out infinite alternate}
+#mini.walk .l2{animation:leg .34s ease-in-out infinite alternate-reverse}
+@keyframes leg{from{transform:rotate(-24deg)}to{transform:rotate(24deg)}}
+#mini.poof{transition:transform .5s cubic-bezier(.5,-.6,.7,1),opacity .5s;opacity:0}
+.stage.gulp .card3{animation:gulp .5s ease}
+@keyframes gulp{40%{transform:scale(1.04) rotate(-2deg)}}
+.spark{position:fixed;width:14px;height:14px;pointer-events:none;animation:fade .7s forwards;z-index:70}
+@keyframes fade{to{opacity:0;transform:translateY(-14px) scale(.4)}}
+
+#eco{overflow-x:clip}
+.about{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,6fr) minmax(0,4fr);gap:clamp(20px,3vw,40px);align-items:start;border-top:1px solid var(--line);padding-top:18px}
+.atext{display:grid;gap:16px;font-size:clamp(17px,1.5vw,19px);line-height:1.6;color:var(--ink2);max-width:60ch}
+.atext .hook1{font:400 clamp(28px,3.4vw,46px)/1.05 var(--serif);color:var(--ink);text-transform:uppercase}
+.atext .hook2{font:400 clamp(22px,2.4vw,30px)/1.15 var(--serif);color:var(--red)}
+.scoop{padding:0;margin-top:-8px;display:grid;gap:14px;justify-items:center;text-align:center;position:sticky;top:80px}
+.stage{perspective:1400px;display:flex;flex-direction:column;align-items:center;touch-action:pan-y;user-select:none;-webkit-user-select:none;width:100%}
+.card3{position:relative;width:100%;aspect-ratio:549/1000;max-height:min(52vh,460px);transform-style:preserve-3d;cursor:grab;outline:none}
+.card3:active{cursor:grabbing}
+.card3:focus-visible{outline:3px solid var(--red);outline-offset:8px;border-radius:24px}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.face.back{transform:rotateY(180deg)}
+.face img{width:100%;height:100%;object-fit:contain;display:block;pointer-events:none;-webkit-user-drag:none}
+.floor{width:min(62%,170px);height:18px;margin-top:-10px;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--ink) 22%,transparent),transparent);pointer-events:none}
+.cwrap{position:relative;width:min(100%,250px);display:flex;justify-content:center}
+.taphint{position:absolute;right:84%;top:27%;display:flex;align-items:flex-end;gap:2px;font:9px/1 var(--pixel);letter-spacing:.06em;color:var(--red);white-space:nowrap;z-index:2;background:none;border:0;padding:8px 0;cursor:pointer;opacity:0;visibility:hidden;transform:translateX(-8px);transition:opacity .5s,transform .5s,visibility .5s}
+.taphint svg{width:22px;height:14px;flex:none;margin-bottom:-9px}
+#about.ready .taphint{opacity:1;visibility:visible;transform:none;animation:bob 1.6s ease-in-out infinite}
+#about[data-state=parlour] .taphint{opacity:0;visibility:hidden;animation:none}
+@keyframes bob{50%{transform:translate(3px,2px)}}
+.card3{cursor:default}
+#about.ready .card3{cursor:pointer}
+#about[data-state=parlour] .card3{cursor:grab}
+#about{padding-top:0;position:relative;--tint:#f3dfb8;transition:background-color .7s,padding .5s}
+#about .drip{position:absolute;left:0;right:0;top:0;height:34px;pointer-events:none;opacity:0;transform:scaleY(0);transform-origin:top;transition:transform .7s cubic-bezier(.3,1.4,.5,1),opacity .3s;
+ background:linear-gradient(var(--tint),var(--tint)) top/100% 8px no-repeat,radial-gradient(14px 20px at 50% 8px,var(--tint) 97%,transparent) 0 0/46px 30px repeat-x,radial-gradient(10px 28px at 50% 8px,var(--tint) 97%,transparent) 21px 0/92px 36px repeat-x}
+#about[data-state=parlour]{background-color:color-mix(in srgb,var(--tint) 24%,var(--bg));padding-top:44px}
+#about[data-state=parlour] .drip{opacity:1;transform:none}
+#about[data-state=parlour] .about{border-top-color:transparent}
+.parlour{display:none;gap:18px;justify-items:start}
+#about[data-state=parlour] .atext{display:none}
+#about[data-state=parlour] .parlour{display:grid;animation:rise .6s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+.pk{font:11px var(--pixel);letter-spacing:.12em;color:var(--red);text-transform:uppercase}
+.ph{font:400 clamp(30px,4vw,56px)/1.02 var(--serif);text-transform:uppercase;margin:0;outline:none}
+.scoops{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;width:100%;max-width:520px}
+.scoops button{background:none;border:0;padding:6px 0 10px;min-width:0;display:grid;justify-items:center;gap:4px;cursor:pointer;color:var(--ink);font:600 clamp(11px,1.2vw,14px) var(--sans);border-radius:12px;transition:transform .25s;outline:none}
+.scoops button svg{width:min(54px,80%);height:auto;aspect-ratio:60/80;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+.scoops button:hover svg{transform:translateY(-6px) rotate(-6deg)}
+.scoops button[aria-pressed=true]{box-shadow:inset 0 -2px 0 var(--red)}
+.scoops button[aria-pressed=true] svg{transform:translateY(-4px) scale(1.08)}
+.scoops button:focus-visible span{outline:2px solid var(--red);outline-offset:3px;border-radius:4px}
+.pick{min-height:7em;max-width:52ch}
+.pick .dot{width:14px;height:14px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)}
+.pick .pk{display:block}
+.pick h3{font:400 clamp(34px,4.6vw,64px)/1 var(--serif);text-transform:uppercase;margin:10px 0 12px;color:var(--ink)}
+.pick .fl{display:inline-flex;align-items:center;gap:8px;font:11px var(--pixel);letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+.pick .fl .dot{width:10px;height:10px}
+.pick p{color:var(--ink2);margin:0 0 14px;font-size:clamp(16px,1.4vw,18px)}
+.pick .show{animation:rise .45s ease both}
+#pback{min-height:32px;padding:0 14px;font-size:13px;font-weight:500}
+.ogrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:center;margin-top:36px}
+.orbit{position:relative;width:min(560px,100%);aspect-ratio:1;margin:0 auto}
+.ring{position:absolute;left:50%;top:50%;border-radius:50%;border:1px solid color-mix(in srgb,var(--ink) 18%,transparent);translate:-50% -50%;animation:spin var(--d) linear infinite}
+.orbit:hover .ring,.orbit:hover .pi,.orbit.hold .ring,.orbit.hold .pi{animation-play-state:paused}
+@keyframes spin{to{rotate:360deg}}
+.slot{position:absolute;left:50%;top:50%;width:0;height:0}
+.pi{position:absolute;translate:-50% -50%;animation:spin var(--d) linear infinite reverse}
+.planet{display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:0;color:var(--ink);cursor:pointer;font:500 13px var(--sans);padding:0}
+.planet .ball{width:var(--s,58px);height:var(--s,58px);border-radius:50%;display:grid;place-items:center;background:var(--bg);border:1px solid var(--ink);transition:background .2s,border-color .2s,scale .2s}
+.planet:hover .ball{scale:1.1}
+.planet.sel .ball{background:var(--red);border-color:var(--red)}
+.planet svg{width:44%;height:44%}
+.planet span{white-space:nowrap}
+.core{position:absolute;left:50%;top:50%;translate:-50% -50%;width:30%;aspect-ratio:1;border-radius:50%;border:1px solid var(--ink);display:grid;place-items:center;text-align:center;background:radial-gradient(circle,var(--card),var(--bg) 70%)}
+.core b{font:400 clamp(22px,3.4vw,40px)/1 var(--script);display:block}
+.core small{font:11px var(--pixel);color:var(--soft)}
+.panel{border-top:1px solid var(--line);padding-top:16px;min-height:190px}
+.panel .k{font:12px var(--pixel);color:var(--red)}
+.panel h3{font:400 clamp(28px,3.4vw,44px)/1 var(--serif);text-transform:uppercase;margin:10px 0 12px}
+.panel p{font-size:17px;color:var(--ink2);max-width:42ch}
+.plist{margin-top:24px;display:flex;flex-wrap:wrap;gap:8px}
+.plist button{min-height:40px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--ink);font:500 14px var(--sans);padding:0 14px;cursor:pointer}
+.plist button[aria-pressed=true]{border-color:var(--red);color:var(--red)}
+
+.pipe{margin-top:36px}
+.row{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(0,4fr);gap:24px;align-items:center;border-top:1px solid var(--line);padding:18px 0}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row .big{font:400 clamp(36px,5.4vw,76px)/.95 var(--serif);text-transform:uppercase;transition:color .3s,transform .3s}
+.row p{color:var(--ink2)}
+.row.act .big{color:var(--red);transform:translateX(12px)}
+.row .lbl b{display:block;color:var(--ink);font-weight:500}
+.loopbar{display:flex;align-items:center;gap:16px;margin-top:24px;flex-wrap:wrap}
+.loopline{flex:1 1 240px;height:2px;background:var(--line);position:relative}
+.loopline i{position:absolute;inset:0 auto 0 0;width:0;background:var(--red)}
+
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:36px}
+.kpi{border-top:1px solid var(--line);padding-top:14px}
+.kpi b{display:block;font:400 clamp(44px,5.4vw,84px)/.95 var(--serif);margin:10px 0 8px}
+.kpi em{font-style:normal;color:var(--red);font-size:14px;font-weight:500}
+.chartcard{margin-top:32px;border:1px solid var(--line);border-radius:24px;padding:clamp(16px,2.6vw,28px)}
+.ctop{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.tabs{display:flex;gap:20px;flex-wrap:wrap}
+.tabs button{border:0;background:none;color:var(--soft);font:500 15px var(--sans);min-height:44px;cursor:pointer;padding:0;border-bottom:1px solid transparent}
+.tabs button[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--red)}
+.legend-up{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--soft)}
+.legend-up i{width:8px;height:8px;background:var(--red)}
+#chart{width:100%;height:clamp(240px,34vw,380px);display:block;margin-top:14px;touch-action:pan-y;cursor:crosshair}
+#chart text{font:12px var(--sans);fill:var(--soft)}
+.tip{min-height:52px;margin-top:8px;display:flex;gap:16px;flex-wrap:wrap;align-items:baseline}
+.tip b{font:400 34px var(--serif)}
+.tip span{color:var(--ink2)}
+.finding{margin-top:18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.finding div{border-top:1px solid var(--line);padding-top:12px;color:var(--ink2)}
+.finding b{color:var(--ink);display:block;font-weight:600}
+details.shot{margin-top:18px}
+details.shot summary{cursor:pointer;font-weight:500;min-height:44px;display:flex;align-items:center;color:var(--red)}
+details.shot img{width:100%;border-radius:14px;margin-top:8px;display:block}
+
+.fgrid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:24px;margin-top:36px}
+.pillars{display:flex;flex-direction:column;align-items:flex-start;gap:2px}
+.pillars button{background:none;border:0;color:var(--soft);font:400 clamp(22px,2.2vw,30px)/1.2 var(--serif);text-transform:uppercase;cursor:pointer;padding:6px 0;min-height:44px;text-align:left;transition:color .2s}
+.pillars button:hover{color:var(--ink)}
+.pillars button[aria-pressed=true]{color:var(--red)}
+.post{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center}
+.mini{color:#fff;aspect-ratio:9/16;border-radius:22px;border:1px solid var(--line);background:var(--card);padding:16px;display:flex;flex-direction:column;justify-content:flex-end;font:400 22px/1.05 var(--serif);text-transform:uppercase;position:relative;overflow:hidden}
+.mini::before{content:"";position:absolute;inset:0;background:var(--g)}
+.mini>*{position:relative}
+.mini small{font:11px var(--pixel);margin-top:10px;text-transform:none;color:#ffffffcc}
+.post h3{font:400 clamp(30px,4vw,56px)/1 var(--serif);text-transform:uppercase}
+.post .fmt{display:inline-block;margin:14px 0;font:12px var(--pixel);color:var(--red)}
+.post p{font-size:18px;color:var(--ink2);max-width:46ch}
+
+.job{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,5fr);gap:24px;border-top:1px solid var(--line);padding:28px 0}
+.job .org{font:400 clamp(34px,4.6vw,64px)/.95 var(--serif);text-transform:uppercase}
+.job .num{font:400 clamp(44px,5vw,72px)/1 var(--serif);color:var(--red)}
+.job .num span{display:block;font:500 14px var(--sans);color:var(--soft);margin-top:6px}
+.job ul{margin:0;padding-left:18px;display:grid;gap:8px;color:var(--ink2)}
+.job li::marker{color:var(--red)}
+
+
+.ai-grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:24px;margin-top:36px}
+.wfs{display:flex;flex-direction:column;align-items:flex-start;gap:2px}
+.wfs button{background:none;border:0;color:var(--soft);font:400 clamp(20px,2vw,28px)/1.15 var(--serif);text-transform:uppercase;cursor:pointer;padding:6px 0;min-height:44px;text-align:left;transition:color .2s}
+.wfs button:hover{color:var(--ink)}
+.wfs button[aria-pressed=true]{color:var(--red)}
+.wfhead{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+.wfhead h3{font:400 clamp(28px,3.4vw,48px)/1 var(--serif);text-transform:uppercase}
+.wfhead p{color:var(--ink2);margin-top:8px;max-width:52ch}
+.flow{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:28px;margin-top:28px}
+.node{border:1px solid var(--line);border-radius:18px;padding:16px;position:relative;transition:border-color .3s,background .3s}
+.node::after{content:"";position:absolute;top:50%;right:-29px;width:28px;height:1px;background:var(--line)}
+.node:last-child::after{display:none}
+.node .who{font:11px var(--pixel);color:var(--soft)}
+.node .who.auto{color:var(--red)}
+.node b{display:block;font-weight:600;margin:8px 0 6px;line-height:1.3}
+.node span.o{font-size:14px;color:var(--soft)}
+.node.on{border-color:var(--red);background:color-mix(in srgb,var(--red) 10%,var(--bg))}
+.node.on::after{background:var(--red)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.tools span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px;transition:background .2s,color .2s,border-color .2s}
+.tools span:hover{background:var(--red);border-color:var(--red);color:#fff}
+.tools small{font:11px var(--pixel);color:var(--soft);margin-left:6px}
+.tk{margin-top:36px}
+.tkr{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:24px;border-top:1px solid var(--line);padding:20px 0;align-items:baseline}
+.tkr h3{font:400 clamp(30px,4vw,56px)/1 var(--serif);text-transform:uppercase}
+.tkr div{display:flex;flex-wrap:wrap;gap:8px}
+.tkr span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px;transition:background .2s,color .2s,border-color .2s}
+.tkr span:hover{background:var(--red);border-color:var(--red);color:#fff}
+.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:56px}
+.box{border-top:1px solid var(--ink);padding-top:14px}
+.box h3{font:12px var(--pixel);color:var(--red);margin-bottom:14px}
+.box .r{margin-bottom:14px}
+.box .r b{display:block;font-weight:600}
+.box .r span{color:var(--soft);font-size:15px}
+
+#contact .stack{font-size:clamp(40px,11vw,170px)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:clamp(32px,5vw,64px)}
+.ccard{border-top:1px solid var(--line);padding-top:14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}
+.ccard .v{font:500 clamp(17px,1.8vw,22px) var(--sans);overflow-wrap:anywhere}
+.ccard small{display:block;color:var(--soft);font-size:13px}
+footer{border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;font-size:13px;color:var(--soft)}
+footer.band{padding-block:18px}
+footer .end{text-align:right}
+
+@media(max-width:900px){
+ .about{grid-template-columns:minmax(0,1fr)}.scoop{position:static;margin-top:0}.acol{order:1}
+ .ai-grid{grid-template-columns:minmax(0,1fr)}.wfs{flex-direction:row;flex-wrap:wrap;gap:4px 18px}
+ nav{grid-template-columns:repeat(2,minmax(0,1fr))}nav .hide{display:none}
+ .sh,.intro,.ogrid,.fgrid,.tkr{grid-template-columns:minmax(0,1fr)}
+ .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.row .lbl{grid-column:1/-1}
+ .job{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.job ul{grid-column:1/-1}
+ .more,.cards{grid-template-columns:minmax(0,1fr)}
+ footer{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){
+ .flow{grid-template-columns:minmax(0,1fr)!important}.node::after{top:auto;bottom:-29px;right:auto;left:24px;width:1px;height:28px}
+ .kpis,.finding,.row{grid-template-columns:minmax(0,1fr)}
+ .trail{grid-template-columns:minmax(0,1fr);gap:64px;padding-top:30px}
+ .trail{gap:44px}
+ .ms{padding-left:34px}
+ #paths .pe{stroke-width:18}#paths .ps{stroke-width:10;stroke-dasharray:6 7}
+ .post{grid-template-columns:minmax(0,120px) minmax(0,1fr)}
+ .planet span{font-size:11px}
+ .planet .ball{width:calc(var(--s,58px)*.75);height:calc(var(--s,58px)*.75)}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<nav>
+  <a class="me" href="#hero">Soumya Chouhan</a>
+  <a class="hide" href="#work">Experience</a>
+  <a class="hide" href="#how">Process</a>
+  <a class="hide" href="#stats">Results</a>
+  <a class="hide" href="#ai">AI workflows</a>
+  <a class="end" href="https://www.linkedin.com/in/soumya-chouhan-144179428" target="_blank" rel="noopener">LinkedIn ↗</a>
+</nav>
+
+<header id="hero" class="band">
+  <div class="wrap">
+    <h1 class="stack" aria-label="Soumya Chouhan, Creative Strategist. AI-integrated workflows.">
+      <span class="ln nm">Soumya Chouhan</span>
+      <span class="ln role"><span class="ul w">CREATIVE STRATEGIST</span></span>
+      <span class="ln pxl ai"><button class="sun" type="button" aria-label="Switch to light theme" title="Switch theme"><svg class="pxi" data-px="sunO"></svg></button> AI-INTEGRATED WORKFLOWS <button class="sun" type="button" aria-label="Switch to light theme" title="Switch theme"><svg class="pxi" data-px="sun"></svg></button></span>
+    </h1>
+    <div class="hcta"><a class="btn b-red mag" href="#stats">See my analytics</a><a class="btn b-line mag" href="#contact">Get in touch</a></div>
+    <div class="trail" id="trail">
+      <div class="ms"><b data-c="55.8" data-s="K+">55.8K+</b><span class="lbl">monthly YouTube audience on a channel I run at Padhle</span></div>
+      <div class="ms"><b data-c="2.6" data-s="K+">2.6K+</b><span class="lbl">YouTube subscribers in a span of a week</span></div>
+      <div class="ms"><b data-c="45" data-s="%" data-p="+">+45%</b><span class="lbl">Instagram reach for Iconera clients</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="about" class="band">
+  <div class="drip" aria-hidden="true"></div>
+  <div class="wrap about">
+    <span class="lbl">About</span>
+    <div class="acol">
+    <div class="atext">
+      <p class="hook1">You might be wondering what an ice cream is doing here.</p>
+      <p class="hook2">Well, a lot.</p>
+      <p>You might have just scrolled past this section. But you didn't, because now your brain is curious enough to read the whole thing. Getting people to stop and actually give a damn is my job.</p>
+      <p>I'm a content strategist who loves everything about marketing, and even more the psychology behind it: why people stop scrolling, watch to the end, click, and come back for more.</p>
+      <p>Short-form is my home ground and YouTube long-form is close behind. When a task gets repetitive, I build AI to handle it. So far that's a skill that clips 50+ videos a day, automated posting for 20+ fan pages, and a metrics portal that updates every hour.</p>
+      <p>Right now I'm Content Head at Padhle, running the whole social media ecosystem. Before that, I grew Instagram for client brands at Iconera and for an IIT-JEE coaching brand at AUROUS.</p>
+      <p class="hook2">Different brands, same trick every time: find the ice cream. 🍦</p>
+    </div>
+    <div class="parlour" id="parlour">
+      <h2 class="ph" id="ph" tabindex="-1"><span class="sc">W</span>hich flavour do you want today?</h2>
+      <div class="scoops" id="scoops" role="group" aria-label="Flavours"></div>
+      <div class="pick" id="pick" aria-live="polite"></div>
+      <button class="btn b-line" id="pback" type="button">← Back</button>
+    </div>
+    </div>
+    <div class="scoop">
+      <div class="stage" id="astage">
+        <div class="cwrap"><button class="taphint" id="taphint" type="button" tabindex="-1">tap to change<svg viewBox="0 0 30 18" aria-hidden="true"><path d="M1 3 C10 3 18 6 26 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M20 14 L26 14 L25 8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="card3" id="card3" tabindex="-1" role="img" aria-label="Soumya's avatar holding an ice cream">
+          <div class="face front"><img alt="" draggable="false" width="549" height="1000"></div>
+          <div class="face back"><img alt="" draggable="false" width="549" height="1000"></div>
+        </div></div>
+        <div class="floor" id="floor" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="band">
+  <div class="wrap">
+    <div class="sh"><span class="lbl"><b>How I work</b>From the problem to the numbers, then again</span><h2><span class="sc">C</span>reative process</h2></div>
+    <div class="pipe" id="pipe"></div>
+    <div class="loopbar">
+      <button class="btn b-red mag" id="play" type="button"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg><span>Play the loop</span></button>
+      <div class="loopline"><i id="loopfill"></i></div>
+    </div>
+  </div>
+</section>
+
+<section id="stats" class="band">
+  <div class="wrap">
+    <div class="sh"><span class="lbl"><b>Results</b>Across Padhle, Iconera and AUROUS</span><h2>Numbers I've <span class="sc">m</span>oved</h2></div>
+    <div class="kpis">
+      <div class="kpi"><span class="lbl">Monthly YouTube audience · Padhle</span><b>55.8K+</b><em>YouTube Studio, 28 days to 16 Dec 2026</em></div>
+      <div class="kpi"><span class="lbl">New subscribers in a week · Padhle</span><b>2.6K+</b><em>on the YouTube channel I run at Padhle</em></div>
+      <div class="kpi"><span class="lbl">Instagram reach · Iconera</span><b>+45%</b><em>across 5 client brands in 2–3 months</em></div>
+      <div class="kpi"><span class="lbl">Follower growth rate · AUROUS</span><b>+35%</b><em>for an IIT-JEE coaching brand</em></div>
+    </div>
+    <div class="chartcard">
+      <p class="lbl" style="margin-bottom:6px"><b style="color:var(--ink);font-weight:500">YouTube channel at Padhle</b> · YouTube Studio, 19 Nov – 16 Dec 2026</p>
+      <div class="ctop">
+        <div class="tabs" role="group" aria-label="Metric">
+          <button type="button" id="t-aud" aria-pressed="true">Monthly audience</button>
+          <button type="button" id="t-sub" aria-pressed="false">Subscribers per day</button>
+        </div>
+        <span class="legend-up"><i></i>Days with uploads</span>
+      </div>
+      <svg id="chart" role="img" aria-label="Line chart of the channel's monthly audience and daily new subscribers from 19 November to 16 December 2026"></svg>
+      <div class="tip" id="tip"><b>55.8K</b><span>Monthly audience on 16 Dec. Move across the chart to see each day.</span></div>
+      <div class="finding">
+        <div><b>Audience jumped from 28 Nov.</b>Monthly audience climbed from about 13K to 55.8K after the run of uploads that started on 28 Nov.</div>
+        <div><b>Subscribers followed the long videos.</b>The biggest days came right after the long-form uploads on 28 and 30 Nov.</div>
+      </div>
+      <p class="lbl" style="margin-top:16px">Lines are traced from the YouTube Studio screenshot below, so daily values are approximate. The totals are YouTube's own.</p>
+      <details class="shot"><summary>See the original YouTube Studio screenshot</summary><img src="insights.jpg" alt="YouTube Studio channel insights: monthly audience 55.8K and subscribers +2.6K, up 2.4K, from 19 Nov to 16 Dec 2026" loading="lazy"></details>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="band">
+  <div class="wrap">
+    <div class="sh"><span class="lbl"><b>Experience</b>2026 – now</span><h2>Where I've <span class="sc">w</span>orked</h2></div>
+    <div id="xp" style="margin-top:36px"></div>
+  </div>
+</section>
+
+<section id="ai" class="band">
+  <div class="wrap">
+    <div class="sh"><span class="lbl"><b>AI</b>Workflows I build</span><h2><span class="sc">A</span>I-automated workflows</h2></div>
+    <div class="intro"><span class="lbl">Why</span><p>I'm very well versed with AI and I've built my own skills to automate the heavy lifting: clipping, posting across platforms and tracking metrics. Pick a workflow and press Run.</p></div>
+    <div class="kpis">
+      <div class="kpi"><span class="lbl">Fan pages I handle</span><b>20+</b><em>all running on automation</em></div>
+      <div class="kpi"><span class="lbl">Videos posted every day</span><b>40+</b><em>automated across platforms</em></div>
+      <div class="kpi"><span class="lbl">Clips generated every day</span><b>50+</b><em>by an AI skill I built</em></div>
+      <div class="kpi"><span class="lbl">Metrics refresh</span><b>Hourly</b><em>in a portal I built with Lovable</em></div>
+    </div>
+    <div class="tools" id="tools"></div>
+    <div class="ai-grid">
+      <div class="wfs" id="wfs" role="group" aria-label="Workflow"></div>
+      <div>
+        <div class="wfhead"><div><h3 id="wft"></h3><p id="wfd"></p></div><button class="btn b-red mag" id="wfrun" type="button"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg><span>Run</span></button></div>
+        <div class="flow" id="flow"></div>
+        <p class="lbl" style="margin-top:18px">Steps marked Automated run on their own. Steps marked Me are where I set the direction and decide.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="eco" class="band rule">
+  <div class="wrap">
+    <div class="sh"><span class="lbl"><b>Platforms and people</b>Click a planet</span><h2>What I <span class="sc">h</span>andle</h2></div>
+    <div class="ogrid">
+      <div class="orbit" id="orbit">
+        <div class="ring" style="width:56%;height:56%;--d:46s" id="r1"></div>
+        <div class="ring" style="width:92%;height:92%;--d:70s" id="r2"></div>
+        <div class="core"><div><b>Soumya</b><small>content head</small></div></div>
+      </div>
+      <div>
+        <div class="panel" id="panel" aria-live="polite"></div>
+        <div class="plist" id="plist" role="group" aria-label="Parts of the ecosystem"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="founders" class="band">
+  <div class="wrap">
+    <div class="sh"><span class="lbl"><b>Personal brands</b>What fascinates me most</span><h2><span class="sc">F</span>ounders are the brand</h2></div>
+    <div class="intro"><span class="lbl">Why</span><p>People trust people before they trust logos. At Padhle I work closely with the founders, so their face, voice and story carry the channel. Pick a pillar to see how I think about it.</p></div>
+    <div class="fgrid">
+      <div class="pillars" id="pillars" role="group" aria-label="Personal brand pillar"></div>
+      <div><div class="post" id="post"></div><p class="lbl" style="margin-top:16px">My approach to founder content. The post ideas are examples written for this page.</p></div>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="skills" class="band">
+  <div class="wrap">
+    <div class="sh"><span class="lbl"><b>Toolkit</b>Skills and tools</span><h2>What I work with</h2></div>
+    <div class="tk" id="sk"></div>
+    <div class="more">
+      <div class="box"><h3>Leadership</h3>
+        <div class="r"><b>Content Head, Cultural Society · 2026</b><span>Lead a team of 10 making all event communication for 4 events a semester, with final sign-off on copy, visuals and timing.</span></div>
+        <div class="r"><b>Strategy Coordinator, Placement Cell · 2024–2025</b><span>Outreach to 70+ companies and placement drives for 500+ students, owning recruiter–student communication.</span></div>
+      </div>
+      <div class="box"><h3>Education</h3>
+        <div class="r"><b>B.Com (Prog.), Rabindranath Tagore University</b><span>Pursuing, expected 2027</span></div>
+        <div class="r"><b>B.Com (Prog.), Lakshmibai College, University of Delhi</b><span>2025 · 7.23 CGPA</span></div>
+      </div>
+      <div class="box"><h3>Also</h3>
+        <div class="r"><b>NSS Volunteer</b></div>
+        <div class="r"><b>Enactus</b></div>
+        <div class="r"><b>Excelsior, the Commerce Society</b></div>
+        <div class="r"><b>Volunteer scribe for differently-abled students</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="band rule">
+  <div class="wrap">
+    <h2 class="stack"><span class="ln"><span class="sc">L</span>ET'S <span class="sc">T</span>ALK</span><span class="ln pxl"><svg class="pxi" data-px="spark"></svg> SAY HI <svg class="pxi" data-px="spark"></svg></span></h2>
+    <div class="cards">
+      <div class="ccard"><div class="v"><small>Email</small>soumyachouhanforwork@gmail.com</div><button class="btn b-red" id="copy" type="button">Copy</button></div>
+      <div class="ccard"><div class="v"><small>LinkedIn</small>linkedin.com/in/soumya-chouhan-144179428</div><a class="btn b-line" href="https://www.linkedin.com/in/soumya-chouhan-144179428" target="_blank" rel="noopener">Open ↗</a></div>
+    </div>
+  </div>
+</section>
+
+<footer class="band"><span>Soumya Chouhan</span><span>Creative Strategist</span><span>AI-integrated workflows</span><span class="end">Bhopal · ©2026</span></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fine=matchMedia('(pointer:fine)').matches;
+
+/* pixel icons */
+const PX={
+ sun:['....#....','.#.....#.','...###...','..#####..','#.#####.#','..#####..','...###...','.#.....#.','....#....'],
+ sunO:['....#....','.#.....#.','...###...','..#...#..','#.#...#.#','..#...#..','...###...','.#.....#.','....#....'],
+ spark:['...#...','...#...','..#.#..','##...##','..#.#..','...#...','...#...'],
+ phone:['.#######.','#.......#','#.......#','#..#....#','#..##...#','#..###..#','#..##...#','#..#....#','#.......#','#.......#','#...#...#','#.......#','.#######.']
+};
+const pxsvg=g=>{const h=g.length,w=g[0].length;let r='';g.forEach((row,y)=>[...row].forEach((c,x)=>{if(c==='#')r+=`<rect x="${x}" y="${y}" width="1.02" height="1.02"/>`}));return{vb:`0 0 ${w} ${h}`,r,w,h}};
+document.querySelectorAll('svg[data-px]').forEach(s=>{const p=pxsvg(PX[s.dataset.px]);s.setAttribute('viewBox',p.vb);s.setAttribute('fill','currentColor');s.setAttribute('aria-hidden','true');s.style.width=(p.w/p.h*.78)+'em';s.innerHTML=p.r});
+const sparkSVG=(()=>{const p=pxsvg(PX.spark);return `<svg viewBox="${p.vb}" fill="#ff3d8b" shape-rendering="crispEdges">${p.r}</svg>`})();
+
+/* theme switch on the pixel suns */
+const root=document.documentElement,suns=[...document.querySelectorAll('.sun')];
+const setMode=m=>{if(m==='light')root.dataset.mode='light';else delete root.dataset.mode;suns.forEach(b=>b.setAttribute('aria-label',m==='light'?'Switch to dark theme':'Switch to light theme'));try{localStorage.setItem('sc-mode',m)}catch(_){}};
+let mode='dark';try{mode=localStorage.getItem('sc-mode')||'dark'}catch(_){}
+setMode(mode);
+suns.forEach(b=>b.addEventListener('click',()=>{mode=mode==='light'?'dark':'light';setMode(mode)}));
+
+/* About avatar: avatar only, a tap sign after 30 s of reading, then the ice cream counter */
+const FL=[
+ {img:'smile',k:'Content strategy',n:'Strawberry',c:'#f4a3b8',d:'The flavour everything else is built on. Goals, audience, the big idea and the plan that holds it together.'},
+ {img:'wink',k:'Content creation',n:'Mango',c:'#ffb347',d:'Hooks, scripts and short-form that make people stop scrolling. Bright, sweet and gone in 30 seconds.'},
+ {img:'proud',k:'Social media management',n:'Lemon',c:'#fbe27a',d:'Calendars, posting on time, comments and DMs across 20+ pages. My everyday scoop.'},
+ {img:'excited',k:'Analytics',n:'Blueberry',c:'#a99be6',d:'YouTube Studio, Instagram Insights and my own hourly metrics portal. Where attention drops, and why.'},
+ {img:'laugh',k:'Performance marketing',n:'Mint',c:'#a8e0c4',d:'That\'s an acquired taste for me, and one I\'m getting to explore right now.'}
+];
+const FN=FL.length,card3=$('card3'),floor=$('floor'),ab=$('about');
+const faces={front:card3.querySelector('.front'),back:card3.querySelector('.back')};
+FL.forEach(f=>{const i=new Image();i.src=`avatar/mood-${f.img}.webp`});
+const scoopSVG=`<svg viewBox="0 0 60 80" aria-hidden="true"><path d="M13 36 L30 77 L47 36Z" fill="#e3a857"/><path d="M30 77 L47 36 L39 36Z" fill="#c98a3d"/><path d="M18 44 L41 40 M21 52 L38 49 M24 60 L35 58" stroke="#b8792f" stroke-width="1.4" opacity=".7"/><path d="M9 37 C5 22 15 8 30 8 C45 8 55 22 51 37 C49 43 43 42 41 37 C39 44 33 44 31 38 C28 44 22 44 20 37 C18 42 11 42 9 37Z" style="fill:var(--c)"/><path d="M17 20 C20 15 25 13 29 13" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none" opacity=".5"/><circle cx="31" cy="7" r="4.5" fill="#d7263d"/></svg>`;
+$('scoops').innerHTML=FL.map((f,i)=>`<button type="button" data-i="${i}" style="--c:${f.c}" aria-pressed="false">${scoopSVG}<span>${esc(f.n)}</span></button>`).join('');
+const faceF={front:0,back:1};
+const setFace=(side,i)=>{faceF[side]=i;const f=FL[i],img=faces[side].querySelector('img');img.src=`avatar/mood-${f.img}.webp`;img.alt=''};
+let ang=0,vis='front',cur=0,fdir=1,fbusy=false,stage='locked',picked=-1;
+const otherS=s=>s==='front'?'back':'front';
+const visAt=a=>(Math.round(a/180)%2===0)?'front':'back';
+const emptyPick=()=>{$('pick').innerHTML=''};
+const renderPick=()=>{const f=FL[cur];picked=cur;ab.style.setProperty('--tint',f.c);
+ $('pick').innerHTML=`<div class="show"><span class="fl"><i class="dot" style="background:${f.c}"></i>${esc(f.n)}</span><h3>${esc(f.k)}</h3><p>${esc(f.d)}</p></div>`;
+ document.querySelectorAll('#scoops button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===cur))};
+const showF=()=>{if(stage==='parlour')renderPick()};
+setFace('front',0);setFace('back',1);emptyPick();
+const rend=a=>{ang=a;card3.style.transform=`rotateY(${a}deg)`;floor.style.transform=`scaleX(${.35+.65*Math.abs(Math.cos(a*Math.PI/180))})`;
+ const v=visAt(a);if(v!==vis){vis=v;cur=faceF[vis];showF();setFace(otherS(vis),(cur+fdir+FN)%FN)}};
+const fease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+const animTo=(target,ms)=>new Promise(res=>{if(still){rend(target);return res()}const from=ang,t0=performance.now();
+ const st=now=>{const t=Math.min((now-t0)/ms,1);rend(from+(target-from)*fease(t));t<1?requestAnimationFrame(st):res()};requestAnimationFrame(st)});
+const flip=async(d,pick)=>{if(fbusy)return;fbusy=true;fdir=d;const rest=Math.round(ang/180)*180;setFace(otherS(vis),pick??(cur+d+FN)%FN);await animTo(rest+180*d,750);fbusy=false};
+const unlock=()=>{if(stage!=='locked')return;stage='ready';ab.classList.add('ready');card3.tabIndex=0;card3.setAttribute('role','button');card3.setAttribute('aria-label','Open the ice cream counter');$('taphint').tabIndex=0;try{localStorage.setItem('sc-scoop','1')}catch(_){}};
+const openParlour=()=>{if(stage!=='ready')return;stage='parlour';ab.dataset.state='parlour';ab.style.setProperty('--tint','#f3dfb8');emptyPick();
+ document.querySelectorAll('#scoops button').forEach(b=>b.setAttribute('aria-pressed','false'));
+ card3.setAttribute('aria-label','Flip the avatar to the next flavour');$('taphint').tabIndex=-1;
+ ab.scrollIntoView({behavior:still?'auto':'smooth',block:'start'});$('ph').focus({preventScroll:true})};
+const closeParlour=()=>{stage='ready';delete ab.dataset.state;card3.setAttribute('aria-label','Open the ice cream counter');$('taphint').tabIndex=0;ab.scrollIntoView({behavior:still?'auto':'smooth',block:'start'})};
+$('taphint').addEventListener('click',openParlour);$('pback').addEventListener('click',closeParlour);
+$('scoops').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;if(i===cur&&picked===cur){return}if(i===cur){renderPick();return}flip(1,i)});
+/* count only the time the About section is actually on screen */
+let seen=0,inView=false;
+new IntersectionObserver(es=>{inView=es[0].isIntersecting},{threshold:.25}).observe(ab);
+const tick=setInterval(()=>{if(stage!=='locked'){clearInterval(tick);return}if(inView&&!document.hidden&&++seen>=30)unlock()},1000);
+try{if(localStorage.getItem('sc-scoop'))unlock()}catch(_){}
+card3.addEventListener('keydown',e=>{if(stage==='ready'&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openParlour();return}if(stage!=='parlour')return;
+ if(e.key==='Enter'||e.key===' '||e.key==='ArrowRight'){e.preventDefault();flip(1)}if(e.key==='ArrowLeft'){e.preventDefault();flip(-1)}});
+let fdrag=null,tapOpen=false;
+card3.addEventListener('pointerdown',e=>{if(stage==='ready'){tapOpen=true;return}if(stage!=='parlour'||fbusy)return;fdrag={x:e.clientX,a:ang,lastX:e.clientX,moved:false};card3.setPointerCapture(e.pointerId)});
+card3.addEventListener('pointermove',e=>{if(!fdrag)return;const dx=e.clientX-fdrag.x;if(Math.abs(dx)>4)fdrag.moved=true;
+ const stp=e.clientX-fdrag.lastX;fdrag.lastX=e.clientX;
+ if(stp){const nd=Math.sign(stp);if(nd!==fdir&&Math.round(ang/180)===Math.round(fdrag.a/180)){fdir=nd;setFace(otherS(vis),(cur+fdir+FN)%FN)}else fdir=nd}
+ rend(fdrag.a+dx*.55)});
+const fend=async()=>{if(tapOpen){tapOpen=false;openParlour();return}if(!fdrag)return;const d=fdrag;fdrag=null;if(!d.moved){flip(1);return}fbusy=true;await animTo(Math.round(ang/180)*180,380);fbusy=false};
+card3.addEventListener('pointerup',fend);card3.addEventListener('pointercancel',()=>{tapOpen=false;fend()});
+
+/* the paved trail: a mini creature walks it, the numbers appear as it passes, then it walks into the avatar's ice cream */
+{
+ const tr=$('trail'),ms=[...tr.querySelectorAll('.ms')],NS='http://www.w3.org/2000/svg';
+ const svg=document.createElementNS(NS,'svg');svg.id='paths';svg.setAttribute('aria-hidden','true');
+ svg.innerHTML='<path class="pe"/><path class="ps"/><path class="mp" fill="none" stroke="none"/><g class="mds"></g>';document.body.appendChild(svg);
+ const pe=svg.querySelector('.pe'),ps=svg.querySelector('.ps'),mp=svg.querySelector('.mp'),mds=svg.querySelector('.mds');
+ const mini=document.createElement('div');mini.id='mini';mini.setAttribute('aria-hidden','true');
+ mini.innerHTML='<svg viewBox="0 0 40 52"><rect class="l1" x="15" y="40" width="3.4" height="10" rx="1.7" fill="#3b2a20"/><rect class="l2" x="21.6" y="40" width="3.4" height="10" rx="1.7" fill="#3b2a20"/><path d="M9 24 L20 46 L31 24Z" fill="#e3a857"/><path d="M20 46 L31 24 L25 24Z" fill="#c98a3d"/><path d="M13 30 L27 28 M15.5 36 L25 34.5" stroke="#b8792f" stroke-width="1.2" opacity=".7"/><path d="M6 25 C3 12 11 5 20 5 C29 5 37 12 34 25 C32 29 28 28.5 27 25 C25 29.5 22 29.5 20 26 C18 29.5 15 29.5 13 25 C12 28.5 8 29 6 25Z" fill="#f4a3b8"/><circle cx="15" cy="16" r="2" fill="#222"/><circle cx="25" cy="16" r="2" fill="#222"/><circle cx="15.6" cy="15.3" r=".6" fill="#fff"/><circle cx="25.6" cy="15.3" r=".6" fill="#fff"/><ellipse cx="11.5" cy="20" rx="2.2" ry="1.3" fill="#e87a9a" opacity=".7"/><ellipse cx="28.5" cy="20" rx="2.2" ry="1.3" fill="#e87a9a" opacity=".7"/><path d="M17.5 20.5 Q20 23 22.5 20.5" stroke="#222" stroke-width="1.2" fill="none" stroke-linecap="round"/><path d="M10 13 C11 9 14 7.5 17 7.5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" opacity=".55"/><circle cx="20" cy="4" r="3.4" fill="#d7263d"/></svg>';
+ document.body.appendChild(mini);
+ const reveal=i=>{const m=ms[i];if(!m||m.classList.contains('on'))return;m.classList.add('on');mds.children[i]?.classList.add('on');
+  const b=m.querySelector('b'),n=+b.dataset.c,sf=b.dataset.s||'',pf=b.dataset.p||'',dec=String(n).includes('.')?1:0,st=performance.now();
+  if(still){b.textContent=pf+n.toFixed(dec)+sf;return}
+  const f=now=>{const q=Math.min(1,(now-st)/1100),e=1-(1-q)**3;b.textContent=pf+(n*e).toFixed(dec)+sf;if(q<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+ let L=0,table=[],stopLen=[],p=0,done=false,started=false,pause=0;
+ const build=()=>{
+  const sx=scrollX,sy=scrollY,pg=r=>({l:r.left+sx,r:r.right+sx,t:r.top+sy,b:r.bottom+sy,w:r.width,h:r.height});
+  const T=pg(tr.getBoundingClientRect()),M=ms.map(m=>pg(m.getBoundingClientRect())),C=pg(card3.getBoundingClientRect()),H=pg($('hero').getBoundingClientRect());
+  const phone=matchMedia('(max-width:560px)').matches,S=[];let A,B;
+  if(phone){const x=T.l+8;A=[x,T.t+6];M.forEach(m=>S.push([x,m.t+m.h/2]));B=[x,M[M.length-1].b+8]}
+  else{const y=Math.max(...M.map(m=>m.b))+34;A=[T.l,y];M.forEach(m=>S.push([m.l+28,y]));B=[T.r,y]}
+  const E=[C.l+C.w*.15,C.t+C.h*.33];
+  const d=`M${A[0]},${A[1]} L${B[0]},${B[1]}`;pe.setAttribute('d',d);ps.setAttribute('d',d);
+  /* the creature hops off the end of the path and walks to the ice cream; that part is not drawn */
+  mp.setAttribute('d',d+` Q${phone?B[0]:E[0]},${phone?E[1]:B[1]} ${E[0]},${E[1]}`);
+  svg.setAttribute('width',document.documentElement.clientWidth);svg.setAttribute('height',Math.ceil(E[1]+40));
+  mds.innerHTML=S.map((q,i)=>`<circle class="md${ms[i].classList.contains('on')?' on':''}" cx="${q[0]}" cy="${q[1]}" r="6"/>`).join('');
+  const old=L;L=mp.getTotalLength();table=[];for(let l=0;l<=L;l+=6){const q=mp.getPointAtLength(l);table.push([l,q.x,q.y])}
+  stopLen=S.map(q=>{let best=0,bd=1e9;table.forEach(t=>{const dd=(t[1]-q[0])**2+(t[2]-q[1])**2;if(dd<bd){bd=dd;best=t[0]}});return best});
+  if(old)p=p/old*L;
+  svg.classList.add('show');place();
+ };
+ let last=null;
+ const place=()=>{if(done||!L)return;const q=mp.getPointAtLength(p),q2=mp.getPointAtLength(Math.min(L,p+4));
+  if(Math.abs(q2.x-q.x)>.6)mini.classList.toggle('left',q2.x<q.x);
+  const bob=mini.classList.contains('walk')?Math.abs(Math.sin(performance.now()/110))*-2.5:0;
+  mini.style.transform=`translate(${q.x-20}px,${q.y-48+bob}px)`};
+ const allowed=()=>{const lim=scrollY+innerHeight-70;let a=L;for(const t of table){if(t[2]>lim){a=t[0];break}}return Math.max(a,stopLen[stopLen.length-1]||0)};
+ const finish=()=>{done=true;mini.classList.remove('walk');mini.classList.add('poof');
+  const q=mp.getPointAtLength(L);mini.style.transform=`translate(${q.x-20}px,${q.y-30}px) scale(0)`;
+  const r=card3.getBoundingClientRect();
+  for(let k=0;k<7;k++){const sp=document.createElement('div');sp.className='spark';sp.innerHTML=sparkSVG;const a=k/7*Math.PI*2;
+   sp.style.left=(q.x-scrollX-7+Math.cos(a)*22)+'px';sp.style.top=(q.y-scrollY-7+Math.sin(a)*22)+'px';document.body.appendChild(sp);setTimeout(()=>sp.remove(),800)}
+  const st=$('astage');st.classList.add('gulp');setTimeout(()=>{st.classList.remove('gulp');mini.remove()},600)};
+ const step=now=>{if(done)return;const dt=last?Math.min(.25,(now-last)/1000):0;last=now;
+  if(pause>0){pause-=dt;mini.classList.remove('walk')}
+  else{const a=allowed(),gap=a-p;
+   if(gap>1){const v=gap>380?520:95;p=Math.min(a,p+v*dt);mini.classList.add('walk')}else mini.classList.remove('walk');
+   stopLen.forEach((sl,i)=>{if(p>=sl&&!ms[i].classList.contains('on')){reveal(i);pause=.75}});
+   if(p>=L-2){p=L;place();finish();return}}
+  place();requestAnimationFrame(step)};
+ if(still){ms.forEach((m,i)=>reveal(i));mini.remove();requestAnimationFrame(()=>{build();mds.querySelectorAll('.md').forEach(c=>c.classList.add('on'))})}
+ else{tr.classList.add('wait');
+  const go=()=>{if(started)return;started=true;build();setTimeout(()=>requestAnimationFrame(step),700)};
+  (document.fonts?document.fonts.ready:Promise.resolve()).then(()=>requestAnimationFrame(go));}
+ let rt;new ResizeObserver(()=>{clearTimeout(rt);rt=setTimeout(()=>{if(started||still)build()},150)}).observe(document.body);
+}
+
+/* hero letters hop on hover */
+document.querySelectorAll('.stack .w').forEach(l=>{l.innerHTML=[...l.textContent].map((c,i)=>`<span style="--i:${i}">${c===' '?'&nbsp;':esc(c)}</span>`).join('');l.addEventListener('pointerenter',()=>{if(still)return;l.classList.remove('go');void l.offsetWidth;l.classList.add('go')})});
+
+/* pink pixel sparkle trail across the whole page */
+if(!still&&fine){let last=0,n=0;addEventListener('pointermove',e=>{const now=performance.now();if(now-last<45||n>24)return;last=now;const d=document.createElement('div');d.className='spark';d.style.left=(e.clientX-7)+'px';d.style.top=(e.clientY-7)+'px';d.innerHTML=sparkSVG;document.body.appendChild(d);n++;setTimeout(()=>{d.remove();n--},700)},{passive:true})}
+
+/* hero count-up */
+if(!still)document.querySelectorAll('[data-n]').forEach(el=>{const n=+el.dataset.n,s=el.dataset.s||'',p=el.dataset.p||'',dec=String(n).includes('.')?1:0,st=performance.now();const f=now=>{const q=Math.min(1,(now-st)/1400),e=1-(1-q)**3;el.textContent=p+(n*e).toFixed(dec)+s;if(q<1)requestAnimationFrame(f)};requestAnimationFrame(f)});
+
+const I={
+ yt:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z"/></svg>',
+ sh:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.8 10.2 16 9.3l1.6-.8a4.3 4.3 0 0 0-3.9-7.7L6.4 4.6a4.3 4.3 0 0 0-.2 7.6l1.8.9-1.6.8a4.3 4.3 0 0 0 3.9 7.7l7.3-3.8a4.3 4.3 0 0 0 .2-7.6zM10 15V9l5 3z"/></svg>',
+ ig:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>',
+ fo:'<svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0z"/></svg>',
+ ed:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg>',
+ an:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 20h18M6 16v-4M11 16V8M16 16v-6M21 16V5"/></svg>',
+ ai:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l1.8 5.6L19.5 9l-5.7 1.6L12 16l-1.8-5.4L4.5 9l5.7-1.4zM19 14l.9 2.6 2.6.9-2.6.9L19 21l-.9-2.6-2.6-.9 2.6-.9zM5 15l.7 1.8 1.8.7-1.8.7L5 20l-.7-1.8-1.8-.7 1.8-.7z"/></svg>',
+ fp:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>',
+ li:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4v11H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6v5.4h-4v-4.8c0-1.2 0-2.7-1.6-2.7s-1.9 1.3-1.9 2.6v4.9h-4z"/></svg>'
+};
+
+/* orbit */
+const P=[
+ {k:'sh',n:'Shorts & Reels',ring:2,a:298,s:70,t:'Short-form',d:'My speciality. Scroll-stopping hooks, tight scripts and a steady posting rhythm, from client Reels at Iconera to Shorts at Padhle.'},
+ {k:'yt',n:'YouTube',ring:2,a:154,s:64,t:'YouTube long-form',d:'Topics, scripts and titles for long videos, checked against YouTube Studio after every upload.'},
+ {k:'fo',n:'Personal brands',ring:2,a:10,s:62,t:'Personal brands',d:'Building founders\' personal brands: what they talk about, how they say it and where it goes out. The part of the job I love most.'},
+ {k:'ed',n:'Editors',ring:1,a:110,s:54,t:'Production team',d:'I brief and lead editors, review every cut and approve it for posting. I can also cut it myself in CapCut and Edits.'},
+ {k:'ig',n:'Instagram',ring:1,a:20,s:56,t:'Instagram',d:'Calendars, Reels, static posts, comments and DMs, all measured in Instagram Insights.'},
+ {k:'li',n:'LinkedIn',ring:1,a:200,s:50,t:'LinkedIn',d:'Scheduled and posted for client brands at Iconera, timed to the platform\'s best hours.'},
+ {k:'ai',n:'AI skills',ring:1,a:290,s:56,t:'AI skills and automation',d:'I build my own AI skills: one clips 50+ videos a day, others post across platforms automatically. Tools: ChatGPT, Claude, Gemini, Perplexity, Midjourney, Higgsfield, Runway and ElevenLabs.'},
+ {k:'fp',n:'Fan pages',ring:2,a:226,s:58,t:'20+ fan pages',d:'I handle 20+ fan pages posting 40+ videos every day, fed by my clipping skill and automated posting.'},
+ {k:'an',n:'Analytics',ring:2,a:82,s:58,t:'Analytics',d:'An hourly metrics portal I built with Lovable, plus YouTube Studio and Instagram Insights. What worked goes into the next plan.'}
+];
+const rings={1:$('r1'),2:$('r2')},ob=$('orbit');
+P.forEach((p,i)=>{const R=rings[p.ring],d=R.style.getPropertyValue('--d'),slot=document.createElement('div');slot.className='slot';slot.style.setProperty('--a',p.a+'deg');
+ slot.innerHTML=`<div class="pi" style="--d:${d}"><button class="planet" type="button" data-i="${i}" style="--s:${p.s}px"><span class="ball">${I[p.k]}</span><span>${esc(p.n)}</span></button></div>`;R.appendChild(slot)});
+const placeSlots=()=>document.querySelectorAll('.slot').forEach(s=>{const half=s.parentElement.clientWidth/2;s.style.transform=`rotate(var(--a)) translateX(${half}px) rotate(calc(-1*var(--a)))`});
+const pro=new ResizeObserver(placeSlots);pro.observe(ob);
+$('plist').innerHTML=P.map((p,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===0}">${esc(p.n)}</button>`).join('');
+const pick=(i,hold)=>{const p=P[i];$('panel').innerHTML=`<span class="k">${esc(p.n)}</span><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>`;
+ document.querySelectorAll('.planet').forEach(x=>x.classList.toggle('sel',+x.dataset.i===i&&!!hold));document.querySelectorAll('#plist button').forEach(x=>x.setAttribute('aria-pressed',+x.dataset.i===i));ob.classList.toggle('hold',!!hold)};
+pick(0,false);
+ob.addEventListener('click',e=>{const b=e.target.closest('.planet');if(b)pick(+b.dataset.i,true)});
+$('plist').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i,true)});
+document.addEventListener('click',e=>{if(!e.target.closest('#orbit')&&!e.target.closest('#plist')){ob.classList.remove('hold');document.querySelectorAll('.planet').forEach(x=>x.classList.remove('sel'))}});
+
+/* pipeline */
+const steps=[
+ {h:'Align',t:'Align on the problem and goals.',p:'I pin down the business outcome, the audience and the constraints (budget, timeline, brand rules) before any brainstorming.',w:'Goals · audience · constraints'},
+ {h:'Research',t:'Research and mine insights.',p:'Competitors, reviews, comments, culture and past creative data, to find why people actually care, not just who they are. My AI workflows do the heavy gathering.',w:'Competitors · comments · AI'},
+ {h:'Strategy',t:'Shape the strategy and big idea.',p:'The core message, the angle (rational or emotional), which channels fit and how we\'ll measure success, in one short strategy doc.',w:'Message · angle · metrics'},
+ {h:'Brief',t:'Write the creative brief.',p:'Hooks, formats, copy direction, must-haves and deadlines, so editors and makers never have to guess.',w:'Hooks · formats · deadlines'},
+ {h:'Produce',t:'Produce and test.',p:'Modular variations of hooks, visuals and CTAs, launched into the right channels, with my AI clipping skill and automated posting doing the volume.',w:'Variations · AI clipping · posting'},
+ {h:'Analyse',t:'Analyse and iterate.',p:'I find where attention drops: hook rate, hold rate, click-through and conversion. Winners get more iterations, misses go back into research.',w:'Studio · Insights · my portal'}
+];
+$('pipe').innerHTML=steps.map((s,i)=>`<div class="row" data-i="${i}"><span class="lbl"><b>Step ${i+1} of ${steps.length}</b>${esc(s.w)}</span><span class="big">${esc(s.h)}</span><p><b style="color:var(--ink);font-weight:600">${esc(s.t)}</b> ${esc(s.p)}</p></div>`).join('');
+const st=[...document.querySelectorAll('.row')];let playing=null;
+const lit=i=>st.forEach((s,j)=>s.classList.toggle('act',j===i));
+st.forEach((s,i)=>{s.addEventListener('pointerenter',()=>{if(!playing)lit(i)});s.addEventListener('pointerleave',()=>{if(!playing)lit(-1)})});
+const stopLoop=label=>{clearInterval(playing);playing=null;$('play').querySelector('span').textContent=label};
+$('play').addEventListener('click',()=>{
+ if(playing){stopLoop('Play the loop');lit(-1);$('loopfill').style.width='0';return}
+ let k=0;$('play').querySelector('span').textContent='Stop';
+ const N=steps.length;const go=()=>{lit(k%N);$('loopfill').style.transition=still?'none':'width .9s ease';$('loopfill').style.width=((k%N)+1)/N*100+'%';k++;if(k>N*2)stopLoop('Play again')};
+ go();playing=setInterval(go,1100)});
+
+/* analytics chart, traced from the YouTube Studio screenshot */
+const AUD=[[0,17.7],[1,16],[3,13.4],[4,13],[7,13],[8,12.6],[9,11.7],[10,14],[12,37.5],[13,43.8],[14,48.6],[15,50.7],[17,52.4],[18,52.9],[20,53.5],[21,54.7],[22,55.7],[23,55.7],[24,55.2],[25,55.7],[27,55.8]];
+const SUB=[[0,3],[1,0],[2,3],[3,0],[5,10],[6,0],[7,0],[8,3],[9,3],[10,257],[11,717],[12,577],[13,270],[14,277],[15,140],[16,63],[17,33],[19,10],[20,17],[21,83],[22,57],[23,10],[25,10],[27,0]];
+const UP=[[2,'1 Short'],[5,'3 uploads'],[9,'1 long video'],[11,'1 long video'],[14,'3 uploads'],[16,'2 uploads'],[18,'2 uploads'],[20,'3 uploads'],[22,'1 Short'],[26,'1 long video']];
+const lerp=(D,x)=>{for(let i=1;i<D.length;i++){if(x<=D[i][0]){const[a,b]=D[i-1],[c,d]=D[i];return b+(d-b)*(x-a)/(c-a||1)}}return D[D.length-1][1]};
+const day=d=>new Date(2026,10,19+d).toLocaleDateString('en-GB',{day:'numeric',month:'short'});
+let metric='aud',hx=27,anim=true;
+const svg=$('chart');
+const draw=()=>{
+ const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;
+ const L=44,R=12,T=14,B=46,iw=W-L-R,ih=H-T-B;
+ const D=metric==='aud'?AUD:SUB,max=metric==='aud'?60:750,ticks=metric==='aud'?[0,20,40,60]:[0,250,500,750];
+ const X=d=>L+d/27*iw,Y=v=>T+ih-v/max*ih;
+ const pts=[];for(let d=0;d<=27;d+=.25)pts.push([X(d),Y(lerp(D,d))]);
+ const line=pts.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)).join('');
+ const area=line+`L${X(27)} ${Y(0)}L${X(0)} ${Y(0)}Z`;
+ const fmtT=v=>metric==='aud'?v+'K':(v?'+'+v:'0');
+ let g=ticks.map(v=>`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" style="stroke:var(--line)"/><text x="${L-8}" y="${Y(v)+4}" text-anchor="end">${fmtT(v)}</text>`).join('');
+ g+=`<defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--ink);stop-opacity:.16"/><stop offset="1" style="stop-color:var(--ink);stop-opacity:0"/></linearGradient></defs>`;
+ g+=`<path d="${area}" fill="url(#ga)"/><path d="${line}" fill="none" style="stroke:var(--ink)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" id="ln"/>`;
+ g+=UP.map(u=>`<rect x="${X(u[0])-4}" y="${T+ih+9}" width="8" height="8" fill="#ff3b2f"/>`).join('');
+ g+=`<text x="${L}" y="${H-6}">19 Nov</text><text x="${W-R}" y="${H-6}" text-anchor="end">16 Dec</text>`;
+ const hv=lerp(D,hx);
+ g+=`<line x1="${X(hx)}" x2="${X(hx)}" y1="${T}" y2="${T+ih}" stroke="#ff3b2f" stroke-dasharray="3 4"/><circle cx="${X(hx)}" cy="${Y(hv)}" r="6" style="fill:var(--red);stroke:var(--bg)" stroke-width="3"/>`;
+ svg.innerHTML=g;
+ const ln=$('ln');if(!still&&ln&&anim){const len=ln.getTotalLength();ln.style.strokeDasharray=len;ln.style.strokeDashoffset=len;ln.getBoundingClientRect();ln.style.transition='stroke-dashoffset 1.1s ease';ln.style.strokeDashoffset=0;anim=false}
+ svg._m={L,iw}};
+const tip=()=>{const d=Math.round(hx),u=UP.find(x=>x[0]===d),v=lerp(metric==='aud'?AUD:SUB,hx);
+ const big=metric==='aud'?(hx===27?'55.8K':'≈ '+v.toFixed(1)+'K'):'≈ '+Math.round(v/10)*10;
+ const lab=metric==='aud'?'monthly audience':'new subscribers that day';
+ $('tip').innerHTML=`<b>${esc(big)}</b><span>${esc(lab)} · ${esc(day(d))}${u?' · '+esc(u[1])+' that day':''}</span>`};
+const move=e=>{const m=svg._m;if(!m)return;const r=svg.getBoundingClientRect();hx=Math.max(0,Math.min(27,(e.clientX-r.left-m.L)/m.iw*27));draw();tip()};
+svg.addEventListener('pointermove',move);svg.addEventListener('pointerdown',move);
+const setM=m=>{metric=m;$('t-aud').setAttribute('aria-pressed',m==='aud');$('t-sub').setAttribute('aria-pressed',m==='sub');hx=m==='aud'?27:11;anim=true;draw();tip()};
+$('t-aud').addEventListener('click',()=>setM('aud'));$('t-sub').addEventListener('click',()=>setM('sub'));
+const cro=new ResizeObserver(draw);cro.observe(svg);
+if('IntersectionObserver' in window){const cio=new IntersectionObserver(es=>{if(es[0].isIntersecting){anim=true;draw();cio.disconnect()}},{threshold:.4});cio.observe(svg)}
+
+/* founder pillars */
+const FP=[
+ {n:'Origin story',g:'linear-gradient(160deg,#2e2e2e,#141414)',h:'Why we started Padhle',f:'Long video + 3 Shorts cut from it',why:'A founder\'s own reason for starting is the one story no competitor can copy. It makes every later video feel personal.'},
+ {n:'Teaching',g:'linear-gradient(160deg,#ff3b2f,#8f1b14)',h:'The 2-minute trick for this chapter',f:'Short, face to camera',why:'Expertise is the trust signal for students. Short teaching clips prove the founder actually knows the subject.'},
+ {n:'Opinions',g:'linear-gradient(160deg,#3a3a3a,#1a1a1a)',h:'Stop making 10 notes for one chapter',f:'Short with a strong hook',why:'A clear point of view gets comments and shares. It gives the founder a voice, not just a face.'},
+ {n:'Behind the scenes',g:'linear-gradient(160deg,#5a2420,#161616)',h:'A day of planning 30 videos',f:'Instagram Reel + Story series',why:'Showing the work builds a human connection and makes the team part of the brand.'},
+ {n:'Student wins',g:'linear-gradient(160deg,#ff3b2f,#3a1210)',h:'She went from 60% to 92%',f:'Reaction Short with the student',why:'Results told through students, with the founder reacting, is social proof that feels earned.'}
+];
+let fi=0;
+const drawF=()=>{const p=FP[fi];$('pillars').innerHTML=FP.map((x,i)=>`<button type="button" aria-pressed="${i===fi}" data-i="${i}">${esc(x.n)}</button>`).join('');
+ $('post').innerHTML=`<div class="mini" style="--g:${p.g}"><span>${esc(p.h)}</span><small>example post idea</small></div><div><h3>${esc(p.n)}</h3><span class="fmt">${esc(p.f)}</span><p>${esc(p.why)}</p></div>`};
+$('pillars').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;fi=+b.dataset.i;drawF()});
+drawF();
+
+/* earlier work */
+const jobs=[
+ {when:'Now',org:'Padhle',pos:'Content Strategist & Content Head',big:'55.8K',bl:'monthly YouTube audience on a channel I run',pts:['Run the whole social media ecosystem: planning, scripting, publishing on time and reviewing analytics.','Lead a team of editors and work closely with the founders on their personal brands, across Shorts, Reels and YouTube long-form.']},
+ {when:'June – September 2026',org:'Iconera',pos:'Content Marketing Strategist',big:'+45%',bl:'Instagram reach across 5 client brands',pts:['Ran content calendars for 5 brands at once on Instagram and LinkedIn, with no missed publish dates.','Scripted and edited Reels around scroll-stopping hooks and shifted formats using weekly reach and engagement data.']},
+ {when:'July – August 2026 · Freelance',org:'AUROUS',pos:'Content Marketing, AUROUS Institute',big:'+35%',bl:'Instagram follower growth rate',pts:['Planned Reels and posts for an IIT-JEE coaching brand and turned student DMs into content ideas.']}
+];
+$('xp').innerHTML=jobs.map(j=>`<article class="job"><div><div class="org">${esc(j.org)}</div><p class="lbl" style="margin-top:10px"><b style="color:var(--ink);font-weight:500;display:block">${esc(j.pos)}</b>${esc(j.when)}</p></div><div class="num">${esc(j.big)}<span>${esc(j.bl)}</span></div><ul>${j.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></article>`).join('');
+
+/* AI workflows */
+const WF=[
+ {n:'Daily clipping',d:'A skill I built turns long videos into 50+ ready clips every single day, with no manual cutting.',s:[['auto','Long videos go in','Lectures and full-length uploads'],['auto','My AI skill finds the best moments','Hook-first, Short-ready'],['auto','50+ clips cut every day','Formatted for Shorts and Reels'],['auto','Queued for posting','Straight into the posting pipeline']]},
+ {n:'Fan page network',d:'I handle 20+ fan pages that post 40+ videos a day, with posting automated across platforms.',s:[['me','I set each page\'s strategy','Niche, tone and content mix'],['auto','Clips matched to the right pages','From the daily clipping skill'],['auto','Posted across platforms','40+ videos every day'],['auto','Results flow into the portal','Tracked every hour']]},
+ {n:'Metrics portal',d:'A portal I built with Lovable tracks every page\'s metrics automatically, every hour.',s:[['me','Built the portal with Lovable','My own metrics dashboard'],['auto','Metrics pulled every hour','For every page and platform'],['auto','One view of what\'s working','No manual spreadsheets'],['me','I decide what to post next','Double down on winners']]},
+ {n:'AI content stack',d:'The AI tools I use at each stage of making content.',s:[['me','Research','Perplexity, ChatGPT, Gemini'],['me','Hooks and scripts','ChatGPT, Claude, Gemini'],['me','Visuals and video','Midjourney, Higgsfield, Runway'],['me','Voice','ElevenLabs']]}
+];
+let wi=0,wt=null;
+const drawW=()=>{const w=WF[wi];
+ $('wfs').innerHTML=WF.map((x,i)=>`<button type="button" aria-pressed="${i===wi}" data-i="${i}">${esc(x.n)}</button>`).join('');
+ $('wft').textContent=w.n;$('wfd').textContent=w.d;
+ $('flow').style.setProperty('--n',w.s.length);
+ $('flow').innerHTML=w.s.map(x=>`<div class="node"><span class="who${x[0]==='auto'?' auto':''}">${x[0]==='auto'?'AUTOMATED':'ME'}</span><b>${esc(x[1])}</b><span class="o">${esc(x[2])}</span></div>`).join('')};
+const stopW=()=>{clearInterval(wt);wt=null;$('wfrun').querySelector('span').textContent='Run'};
+$('wfs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;stopW();wi=+b.dataset.i;drawW()});
+$('wfrun').addEventListener('click',()=>{if(wt){stopW();document.querySelectorAll('.node').forEach(n=>n.classList.remove('on'));return}
+ const ns=[...document.querySelectorAll('.node')];ns.forEach(n=>n.classList.remove('on'));let k=0;$('wfrun').querySelector('span').textContent='Stop';
+ const go=()=>{if(k<ns.length){ns[k].classList.add('on');k++}else{stopW();$('wfrun').querySelector('span').textContent='Run again'}};go();wt=setInterval(go,still?150:700)});
+drawW();
+const TL=[['ChatGPT','writing'],['Claude','skills & scripts'],['Gemini','writing'],['Perplexity','research'],['Midjourney','images'],['Higgsfield','video'],['Runway','video'],['ElevenLabs','voice'],['Lovable','metrics portal']];
+$('tools').innerHTML=TL.map(t=>`<span>${esc(t[0])}<small>${esc(t[1])}</small></span>`).join('');
+
+/* toolkit */
+const S=[['Strategy',['Social media ecosystem planning','Content calendars','Founder personal branding','Short-form strategy','YouTube long-form','Campaign execution']],['Writing',['Short-form scripting','Copywriting hooks','Titles & captions','Trend & competitor research']],['AI',['Custom AI skills','AI clipping (50+ a day)','Automated cross-platform posting','Hourly metrics portal (Lovable)','ChatGPT','Claude','Gemini','Perplexity','Midjourney','Higgsfield','Runway','ElevenLabs']],['Team',['Leading an editing team','Video review & feedback','Working with founders','Community management']],['Tools',['YouTube Studio','Instagram Insights','Google Analytics','CapCut','Edits','VN','Canva','MS Excel','MS Office']]];
+$('sk').innerHTML=S.map(s=>`<div class="tkr"><h3>${esc(s[0])}</h3><div>${s[1].map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+
+/* magnetic buttons */
+if(!still&&fine)document.querySelectorAll('.mag').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`});b.addEventListener('pointerleave',()=>b.style.transform='')});
+
+/* copy email */
+$('copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('soumyachouhanforwork@gmail.com');b.textContent='Copied'}catch(_){b.textContent='Select and copy'}setTimeout(()=>b.textContent='Copy',2000)});
+
+/* scroll progress */
+const pr=$('prog');addEventListener('scroll',()=>{const h=document.documentElement;pr.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+}
+</script>
+</body>
+</html>
