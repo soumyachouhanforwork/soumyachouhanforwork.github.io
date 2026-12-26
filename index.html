@@ -179,9 +179,9 @@ nav .end{justify-content:flex-end}
 .loopline{flex:1 1 240px;height:2px;background:var(--line);position:relative}
 .loopline i{position:absolute;inset:0 auto 0 0;width:0;background:var(--red)}
 
-.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:36px}
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px;margin-top:36px}
 .kpi{border-top:1px solid var(--line);padding-top:14px}
-.kpi b{display:block;font:400 clamp(44px,5.4vw,84px)/.95 var(--serif);margin:10px 0 8px}
+.kpi b{display:block;font:400 clamp(44px,4.4vw,72px)/.95 var(--serif);margin:10px 0 8px}
 .kpi em{font-style:normal;color:var(--red);font-size:14px;font-weight:500}
 .chartcard{margin-top:32px;border:1px solid var(--line);border-radius:24px;padding:clamp(16px,2.6vw,28px)}
 .ctop{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
@@ -315,7 +315,7 @@ footer .end{text-align:right}
     </h1>
     <div class="hcta"><a class="btn b-red mag" href="#stats">See my analytics</a><a class="btn b-line mag" href="#contact">Get in touch</a></div>
     <div class="trail" id="trail">
-      <div class="ms"><b data-c="55.8" data-s="K+">55.8K+</b><span class="lbl">monthly YouTube audience on a channel I run at Papergist Innovations</span></div>
+      <div class="ms"><b data-c="61.8" data-s="K+">61.8K+</b><span class="lbl">monthly YouTube audience on a channel I run at Papergist Innovations</span></div>
       <div class="ms"><b data-c="2.6" data-s="K+">2.6K+</b><span class="lbl">YouTube subscribers in a span of a week</span></div>
       <div class="ms"><b data-c="45" data-s="%" data-p="+">+45%</b><span class="lbl">Instagram reach for Iconera clients</span></div>
     </div>
@@ -371,13 +371,14 @@ footer .end{text-align:right}
   <div class="wrap">
     <div class="sh"><span class="lbl"><b>Results</b>Across Papergist Innovations, Iconera and AUROUS</span><h2>Numbers I've <span class="sc">m</span>oved</h2></div>
     <div class="kpis">
-      <div class="kpi"><span class="lbl">Monthly YouTube audience · Papergist Innovations</span><b>55.8K+</b><em>YouTube Studio, 28 days to 16 Dec 2026</em></div>
+      <div class="kpi"><span class="lbl">Monthly YouTube audience · Papergist Innovations</span><b>61.8K+</b><em>YouTube Studio, 28 days to 25 Dec 2026</em></div>
       <div class="kpi"><span class="lbl">New subscribers in a week · Papergist Innovations</span><b>2.6K+</b><em>on the YouTube channel I run at Papergist Innovations</em></div>
+      <div class="kpi"><span class="lbl">Instagram Reel views · Papergist Innovations</span><b>680K+</b><em>NEET Chanakya and NEET Prayaas, 42 Reels, 24 Nov – 26 Dec 2026</em></div>
       <div class="kpi"><span class="lbl">Instagram reach · Iconera</span><b>+45%</b><em>across 5 client brands in 2–3 months</em></div>
       <div class="kpi"><span class="lbl">Follower growth rate · AUROUS</span><b>+35%</b><em>for an IIT-JEE coaching brand</em></div>
     </div>
     <div class="chartcard">
-      <p class="lbl" style="margin-bottom:6px"><b style="color:var(--ink);font-weight:500">YouTube channel at Papergist Innovations</b> · YouTube Studio, 19 Nov – 16 Dec 2026</p>
+      <p class="lbl" style="margin-bottom:6px"><b style="color:var(--ink);font-weight:500">YouTube channel at Papergist Innovations</b> · YouTube Studio, 28 Nov – 25 Dec 2026</p>
       <div class="ctop">
         <div class="tabs" role="group" aria-label="Metric">
           <button type="button" id="t-aud" aria-pressed="true">Monthly audience</button>
@@ -385,14 +386,14 @@ footer .end{text-align:right}
         </div>
         <span class="legend-up"><i></i>Days with uploads</span>
       </div>
-      <svg id="chart" role="img" aria-label="Line chart of the channel's monthly audience and daily new subscribers from 19 November to 16 December 2026"></svg>
-      <div class="tip" id="tip"><b>55.8K</b><span>Monthly audience on 16 Dec. Move across the chart to see each day.</span></div>
+      <svg id="chart" role="img" aria-label="Line chart of the channel's monthly audience and daily new subscribers from 28 November to 25 December 2026"></svg>
+      <div class="tip" id="tip"><b>61.8K</b><span>Monthly audience on 24 Dec, the latest day with data. Move across the chart to see each day.</span></div>
       <div class="finding">
-        <div><b>Audience jumped from 28 Nov.</b>Monthly audience climbed from about 13K to 55.8K after the run of uploads that started on 28 Nov.</div>
+        <div><b>Audience jumped from 28 Nov.</b>Monthly audience climbed from about 12K to 61.8K after the run of uploads that started on 28 Nov.</div>
         <div><b>Subscribers followed the long videos.</b>The biggest days came right after the long-form uploads on 28 and 30 Nov.</div>
       </div>
       <p class="lbl" style="margin-top:16px">Lines are traced from the YouTube Studio screenshot below, so daily values are approximate. The totals are YouTube's own.</p>
-      <details class="shot"><summary>See the original YouTube Studio screenshot</summary><img src="insights.jpg" alt="YouTube Studio channel insights: monthly audience 55.8K and subscribers +2.6K, up 2.4K, from 19 Nov to 16 Dec 2026" loading="lazy"></details>
+      <details class="shot"><summary>See the original YouTube Studio screenshot</summary><img src="insights.jpg" alt="YouTube Studio channel insights: monthly audience 61.8K and subscribers +2.8K, up 2.4K, from 28 Nov to 25 Dec 2026" loading="lazy"></details>
     </div>
   </div>
 </section>
@@ -696,39 +697,40 @@ $('play').addEventListener('click',()=>{
  go();playing=setInterval(go,1100)});
 
 /* analytics chart, traced from the YouTube Studio screenshot */
-const AUD=[[0,17.7],[1,16],[3,13.4],[4,13],[7,13],[8,12.6],[9,11.7],[10,14],[12,37.5],[13,43.8],[14,48.6],[15,50.7],[17,52.4],[18,52.9],[20,53.5],[21,54.7],[22,55.7],[23,55.7],[24,55.2],[25,55.7],[27,55.8]];
-const SUB=[[0,3],[1,0],[2,3],[3,0],[5,10],[6,0],[7,0],[8,3],[9,3],[10,257],[11,717],[12,577],[13,270],[14,277],[15,140],[16,63],[17,33],[19,10],[20,17],[21,83],[22,57],[23,10],[25,10],[27,0]];
-const UP=[[2,'1 Short'],[5,'3 uploads'],[9,'1 long video'],[11,'1 long video'],[14,'3 uploads'],[16,'2 uploads'],[18,'2 uploads'],[20,'3 uploads'],[22,'1 Short'],[26,'1 long video']];
+const AUD=[[0,11.8],[1,14.2],[2,25.6],[3,37.9],[4,44.3],[5,48.6],[6,51.2],[7,52.2],[8,53],[9,53.4],[10,53.6],[11,53.9],[12,55.4],[13,56.1],[14,55.9],[15,55.8],[16,56],[17,55.9],[18,55.9],[19,55.8],[20,56],[21,56],[22,56],[23,58.7],[24,60.4],[25,61.2],[26,61.8]];
+const SUB=[[0,7],[1,263],[2,723],[3,581],[4,277],[5,279],[6,143],[7,68],[8,36],[9,26],[10,12],[11,17],[12,84],[13,58],[14,13],[15,13],[16,14],[17,4],[18,3],[19,0],[20,20],[21,4],[22,3],[23,55],[24,33],[25,24],[26,19],[27,0]];
+const UP=[[0,'1 long video'],[2,'1 long video'],[5,'3 uploads'],[7,'2 uploads'],[9,'2 uploads'],[11,'3 uploads'],[13,'1 Short'],[17,'1 long video'],[19,'2 uploads'],[23,'2 uploads'],[26,'1 long video']];
 const lerp=(D,x)=>{for(let i=1;i<D.length;i++){if(x<=D[i][0]){const[a,b]=D[i-1],[c,d]=D[i];return b+(d-b)*(x-a)/(c-a||1)}}return D[D.length-1][1]};
-const day=d=>new Date(2026,10,19+d).toLocaleDateString('en-GB',{day:'numeric',month:'short'});
-let metric='aud',hx=27,anim=true;
+const day=d=>new Date(2026,10,28+d).toLocaleDateString('en-GB',{day:'numeric',month:'short'});
+let metric='aud',hx=26,anim=true;
+const last=()=>metric==='aud'?26:27; /* Studio has no audience figure for 25 Dec yet */
 const svg=$('chart');
 const draw=()=>{
  const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;
  const L=44,R=12,T=14,B=46,iw=W-L-R,ih=H-T-B;
- const D=metric==='aud'?AUD:SUB,max=metric==='aud'?60:750,ticks=metric==='aud'?[0,20,40,60]:[0,250,500,750];
+ const D=metric==='aud'?AUD:SUB,max=metric==='aud'?75:750,ticks=metric==='aud'?[0,25,50,75]:[0,250,500,750];
  const X=d=>L+d/27*iw,Y=v=>T+ih-v/max*ih;
- const pts=[];for(let d=0;d<=27;d+=.25)pts.push([X(d),Y(lerp(D,d))]);
+ const pts=[];for(let d=0;d<=last();d+=.25)pts.push([X(d),Y(lerp(D,d))]);
  const line=pts.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)).join('');
- const area=line+`L${X(27)} ${Y(0)}L${X(0)} ${Y(0)}Z`;
+ const area=line+`L${X(last())} ${Y(0)}L${X(0)} ${Y(0)}Z`;
  const fmtT=v=>metric==='aud'?v+'K':(v?'+'+v:'0');
  let g=ticks.map(v=>`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" style="stroke:var(--line)"/><text x="${L-8}" y="${Y(v)+4}" text-anchor="end">${fmtT(v)}</text>`).join('');
  g+=`<defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--ink);stop-opacity:.16"/><stop offset="1" style="stop-color:var(--ink);stop-opacity:0"/></linearGradient></defs>`;
  g+=`<path d="${area}" fill="url(#ga)"/><path d="${line}" fill="none" style="stroke:var(--ink)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" id="ln"/>`;
  g+=UP.map(u=>`<rect x="${X(u[0])-4}" y="${T+ih+9}" width="8" height="8" fill="#ff3b2f"/>`).join('');
- g+=`<text x="${L}" y="${H-6}">19 Nov</text><text x="${W-R}" y="${H-6}" text-anchor="end">16 Dec</text>`;
+ g+=`<text x="${L}" y="${H-6}">28 Nov</text><text x="${W-R}" y="${H-6}" text-anchor="end">25 Dec</text>`;
  const hv=lerp(D,hx);
  g+=`<line x1="${X(hx)}" x2="${X(hx)}" y1="${T}" y2="${T+ih}" stroke="#ff3b2f" stroke-dasharray="3 4"/><circle cx="${X(hx)}" cy="${Y(hv)}" r="6" style="fill:var(--red);stroke:var(--bg)" stroke-width="3"/>`;
  svg.innerHTML=g;
  const ln=$('ln');if(!still&&ln&&anim){const len=ln.getTotalLength();ln.style.strokeDasharray=len;ln.style.strokeDashoffset=len;ln.getBoundingClientRect();ln.style.transition='stroke-dashoffset 1.1s ease';ln.style.strokeDashoffset=0;anim=false}
  svg._m={L,iw}};
 const tip=()=>{const d=Math.round(hx),u=UP.find(x=>x[0]===d),v=lerp(metric==='aud'?AUD:SUB,hx);
- const big=metric==='aud'?(hx===27?'55.8K':'≈ '+v.toFixed(1)+'K'):'≈ '+Math.round(v/10)*10;
+ const big=metric==='aud'?(hx===26?'61.8K':'≈ '+v.toFixed(1)+'K'):'≈ '+Math.round(v/10)*10;
  const lab=metric==='aud'?'monthly audience':'new subscribers that day';
  $('tip').innerHTML=`<b>${esc(big)}</b><span>${esc(lab)} · ${esc(day(d))}${u?' · '+esc(u[1])+' that day':''}</span>`};
-const move=e=>{const m=svg._m;if(!m)return;const r=svg.getBoundingClientRect();hx=Math.max(0,Math.min(27,(e.clientX-r.left-m.L)/m.iw*27));draw();tip()};
+const move=e=>{const m=svg._m;if(!m)return;const r=svg.getBoundingClientRect();hx=Math.max(0,Math.min(last(),(e.clientX-r.left-m.L)/m.iw*27));draw();tip()};
 svg.addEventListener('pointermove',move);svg.addEventListener('pointerdown',move);
-const setM=m=>{metric=m;$('t-aud').setAttribute('aria-pressed',m==='aud');$('t-sub').setAttribute('aria-pressed',m==='sub');hx=m==='aud'?27:11;anim=true;draw();tip()};
+const setM=m=>{metric=m;$('t-aud').setAttribute('aria-pressed',m==='aud');$('t-sub').setAttribute('aria-pressed',m==='sub');hx=m==='aud'?26:2;anim=true;draw();tip()};
 $('t-aud').addEventListener('click',()=>setM('aud'));$('t-sub').addEventListener('click',()=>setM('sub'));
 const cro=new ResizeObserver(draw);cro.observe(svg);
 if('IntersectionObserver' in window){const cio=new IntersectionObserver(es=>{if(es[0].isIntersecting){anim=true;draw();cio.disconnect()}},{threshold:.4});cio.observe(svg)}
@@ -749,7 +751,7 @@ drawF();
 
 /* earlier work */
 const jobs=[
- {when:'Now',org:'Papergist Innovations',pos:'Content Strategist & Content Head',big:'55.8K',bl:'monthly YouTube audience on a channel I run',pts:['Run the whole social media ecosystem: planning, scripting, publishing on time and reviewing analytics.','Lead a team of editors and work closely with the founders on their personal brands, across Shorts, Reels and YouTube long-form.']},
+ {when:'Now',org:'Papergist Innovations',pos:'Content Strategist & Content Head',big:'61.8K',bl:'monthly YouTube audience on a channel I run',pts:['Run the whole social media ecosystem: planning, scripting, publishing on time and reviewing analytics.','Lead a team of editors and work closely with the founders on their personal brands, across Shorts, Reels and YouTube long-form.','Two new NEET Instagram pages, NEET Chanakya and NEET Prayaas, passed 680K Reel views in about a month, with one Reel at 342K+.']},
  {when:'June – September 2026',org:'Iconera',pos:'Content Marketing Strategist',big:'+45%',bl:'Instagram reach across 5 client brands',pts:['Ran content calendars for 5 brands at once on Instagram and LinkedIn, with no missed publish dates.','Scripted and edited Reels around scroll-stopping hooks and shifted formats using weekly reach and engagement data.']},
  {when:'July – August 2026 · Freelance',org:'AUROUS',pos:'Content Marketing, AUROUS Institute',big:'+35%',bl:'Instagram follower growth rate',pts:['Planned Reels and posts for an IIT-JEE coaching brand and turned student DMs into content ideas.']}
 ];
